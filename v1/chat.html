@@ -1,0 +1,247 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAP Aqua — Sustainable Aquaculture</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <!-- Replace src with the actual MAP Aqua logo path -->
+        <img src="assets/logo.webp" alt="MAP Aqua" class="logo">
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#technologies">Technologies</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#technologies">Technologies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <video nocontrols autoplay muted loop class="background-video" aria-hidden="true">
+        <source src="assets/hero-video.mp4" type="video/mp4">
+      </video>
+    </section>
+    <!-- Hero -->
+    <section class="hero" aria-label="Hero section">
+      <picture class="hero-media">
+        <!-- Desktop/large image -->
+        <source media="(min-width:1200px)" srcset="assets/land.jpg">
+        <source media="(min-width:600px)" srcset="assets/land.jpg">
+        <img src="assets/land.jpg" alt="Aquaculture tanks" loading="lazy">
+      </picture>
+
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <h1 class="hero-title">Your MAP to<br> Sustainable Aquaculture</h1>
+        <p class="hero-sub">Designing recirculating aquaculture systems (RAS) for efficient and sustainable production.</p>
+        <p>
+          <a class="btn-primary" href="#capabilities">Explore Our Systems</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about container">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>About Us</h2>
+          <p>MAP Aqua combines engineering excellence with ecological practices to design recirculating aquaculture systems (RAS) that maximize productivity while minimizing environmental impact. We deliver feasibility studies, conceptual and detailed design, construction and commissioning, and long-term support.</p>
+        </div>
+        <div class="about-image" aria-hidden="true">
+          <img src="assets/about.jpg" alt="MAP Aqua installation" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="capabilities" class="section capabilities">
+      <div class="container">
+        <h2>Capabilities</h2>
+        <p class="section-lead">Comprehensive services across the entire lifecycle of aquaculture projects.</p>
+
+        <div class="cap-grid" role="list">
+          <article class="cap-card" role="listitem">
+            <div class="cap-icon" aria-hidden="true">📊</div>
+            <h3>Feasibility Study</h3>
+            <p>Market, water and site analysis to validate project viability.</p>
+          </article>
+
+          <article class="cap-card" role="listitem">
+            <div class="cap-icon" aria-hidden="true">💡</div>
+            <h3>Conceptual Design</h3>
+            <p>Architecture and systems concept that balance cost and performance.</p>
+          </article>
+
+          <article class="cap-card" role="listitem">
+            <div class="cap-icon" aria-hidden="true">📐</div>
+            <h3>Detailed Design</h3>
+            <p>Full engineering drawings, P&IDs and equipment specifications.</p>
+          </article>
+
+          <article class="cap-card" role="listitem">
+            <div class="cap-icon" aria-hidden="true">⚙️</div>
+            <h3>Engineering</h3>
+            <p>Process automation, controls and monitoring integration.</p>
+          </article>
+
+          <article class="cap-card" role="listitem">
+            <div class="cap-icon" aria-hidden="true">🔧</div>
+            <h3>Project & Construction</h3>
+            <p>Turnkey execution including civil works and commissioning.</p>
+          </article>
+
+          <article class="cap-card" role="listitem">
+            <div class="cap-icon" aria-hidden="true">🎓</div>
+            <h3>Commissioning & Training</h3>
+            <p>Handover, training and operational optimization support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technologies -->
+    <section id="technologies" class="section tech">
+      <div class="container tech-grid">
+        <div class="tech-text">
+          <h2>Technologies</h2>
+          <p>Engineering meets ecology: advanced RAS designs, smart monitoring, automated feeding, and energy-efficient water treatment.</p>
+
+          <ul class="stats">
+            <li><strong>&gt;20</strong><span>Years of Experience</span></li>
+            <li><strong>14</strong><span>Countries</span></li>
+            <li><strong>50,000</strong><span>Tons Annual Capacity</span></li>
+          </ul>
+        </div>
+
+        <div class="tech-image" aria-hidden="true">
+          <img src="assets/tech.jpg" alt="RAS technology" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact container">
+      <div class="contact-grid">
+        <div class="contact-form">
+          <h2>Contact Us</h2>
+          <p>Send a message to request a study or more information.</p>
+
+          <form action="#" method="post" class="form" novalidate>
+            <label>
+              <span class="sr-only">Name</span>
+              <input type="text" name="name" placeholder="Name" required>
+            </label>
+
+            <label>
+              <span class="sr-only">Email</span>
+              <input type="email" name="email" placeholder="Email" required>
+            </label>
+
+            <label>
+              <span class="sr-only">Message</span>
+              <textarea name="message" rows="5" placeholder="Message" required></textarea>
+            </label>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+          </form>
+        </div>
+
+        <div class="contact-info">
+          <h3>MAP Aqua</h3>
+          <p>Address line (replace with real address)<br>Phone: +1 (000) 000-0000<br>Email: info@mapaqua.com</p>
+
+          <div class="map-placeholder" aria-hidden="true">[Map preview]</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="MAP Aqua" class="logo--small">
+        <p>© <span id="year"></span> MAP Aqua — All rights reserved.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#technologies">Technologies</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // small scripts: menu toggle, set year, smooth scroll
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const toggle = document.querySelector('.menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      if (mobileMenu.hasAttribute('hidden')) {
+        mobileMenu.removeAttribute('hidden');
+      } else {
+        mobileMenu.setAttribute('hidden', '');
+      }
+    });
+
+    // smooth scrolling for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // close mobile menu
+          if (!mobileMenu.hasAttribute('hidden')) mobileMenu.setAttribute('hidden','');
+          toggle.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+
+    // sticky header class on scroll
+    const header = document.querySelector('.site-header');
+    const topOffset = 10;
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > topOffset) header.classList.add('scrolled');
+      else header.classList.remove('scrolled');
+    });
+  </script>
+</body>
+</html>

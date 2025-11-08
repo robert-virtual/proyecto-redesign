@@ -1,0 +1,53 @@
+
+:root{
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{
+    font-family: var(--font-sans);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header-inner{
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.15);
+
+}
+.site-header{
+    position: relative;
+    background: transparent;
+    transition: background .25s ease, box-shadow .25s ease;
+}
+
+.header-inner nav {
+    background: transparent ;
+}
+.header-inner nav ul{
+    background: transparent;
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.header-inner nav a{
+    text-decoration: none; 
+    color: #F5F5F5;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+.header-inner nav a:hover{
+      color: #2ECC71; /* verde brillante */
+}
+
+
+
+.main-video{
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    width: 100%;
+}

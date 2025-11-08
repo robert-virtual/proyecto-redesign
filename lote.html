@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lote</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .w-full {
+            width: 90%;
+        }
+
+        .h-screen {
+            height: 100vh;
+        }
+
+        .h-1\/2 {
+            height: 50vh;
+        }
+
+        .mt-10 {
+            margin-top: 10rem;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .carrusel-image {
+            width: 100vw;
+            object-fit: cover;
+            height: 100vh;
+            border-radius: 8px;
+        }
+        .carrusel{
+            position: relative;
+        }
+        .carrusel-btn{
+            position: absolute;
+            width: 5rem; 
+            background: none ;
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            cursor: pointer;
+        }
+        .right-0{
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        .left-0{
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        .carrusel-info{
+            position: absolute;
+            bottom: 3px;
+            left: 0px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .font-3{
+            font-size: 2rem;
+        }
+        .my-2{
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+        .ml-2{
+            margin-left: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <header class="navbar" >
+        <div class="logo">
+            <img src="assets/logo_bird.png" alt="Logo de la empresa">
+            <span class="color-white">Brand</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#images">Imagenes</a></li>
+                <li><a href="#view3d">Vista 3D</a></li>
+                <li><a href="#lots">Lotes</a></li>
+                <li><a href="#contact">Contactanos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <secion id="images" class="w-full h-1/2 ">
+        <!-- carrusel de imagenes -->
+        <div class="carrusel">
+            <button id="next-image" class="carrusel-btn left-0">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                    stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
+                </svg>
+            </button>
+            <div id="image-container">
+                <img id="carrusel-image" class="carrusel-image" src="https://images.pexels.com/photos/210617/pexels-photo-210617.jpeg" alt="Imagen del lote">
+                <div class="carrusel-info overlay-bottom-left p-2 color-white">
+                    <button class="btn-primary">Me interesa</button>
+                    <div class="row">
+                        <span>Formas de pago: Contado, Crédito Bancario, Financiamiento Propio</span>
+                    </div>
+                </div>
+            </div>
+            <button id="prev-image" class="carrusel-btn right-0">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                </svg>
+            </button>
+        </div>
+    </secion>
+    <main>
+        <!-- <iframe class="w-full h-screen" src="https://www.google.com/maps/embed?pb=!4v1762298178469!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ19qX2JQN0FF!2m2!1d14.04126648972606!2d-86.57351082183256!3f325.96395527208927!4f2.721452552930728!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> -->
+        <h2 class="color-black my-2 font-3 ml-2">Tours 3D</h2>
+        <div id="view3d" class="center col ">
+            <!-- <iframe  class="w-full h-screen" src="https://www.google.com/maps/embed?pb=!4v1762298380594!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRGFxLWp2dGdF!2m2!1d14.03090061785208!2d-86.56850131172756!3f15.415409145011665!4f0!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> -->
+            <iframe class="w-full h-screen"
+                src="https://www.google.com/maps/embed?pb=!4v1762299395662!6m8!1m7!1ssFKUmMSf5j_N6EMjFXxUtA!2m2!1d41.41235067132954!2d-77.68303600678578!3f40.0606374198096!4f7.842885316696439!5f0.7820865974627469"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </main>
+    <script>
+        const myHeaders = new Headers();
+        myHeaders.append("Authorization", "mhk3Apd1onFbcj3QXDPtVPeu5fXL5KFqURctgdtCAu81fkxwOwcq3qij");
+        myHeaders.append("Accept", "application/json");
+        //myHeaders.append("Cookie", "__cf_bm=SlwEoliQpbn4.YcXjB9FsNyuEMKXTVlCvUSqIoSNWFo-1762271836-1.0.1.1-6zYm2CT2_jHcKkhSAVjAOUFDQeTFVAtmJmXnUjezLoGni95QyZBr4G1gCG_IKFX1pHNRLzmLROzl3YwrYRKVGkkI6G1Gs6PzXZH4kdidSwg; _cfuvid=0yLg5Bf5y_r1hivXQUV0bRNQlZ0QLY8973abjyVXy6c-1762271836392-0.0.1.1-604800000");
+
+        const requestOptions = {
+            method: "GET",
+            headers: myHeaders,
+        };
+        
+        const images = [];
+        if (localStorage.getItem('images')) {
+            const storedImages = JSON.parse(localStorage.getItem('images'));
+            storedImages.forEach(img => images.push(img));
+        }else{
+        
+        fetch("https://api.pexels.com/v1/search?query=land&per_page=5", requestOptions)
+            .then((response) => response.json())
+            .then((result) => {
+                localStorage.setItem('images', JSON.stringify(result.photos.map(photo => photo.src.original)));
+                result.photos.map(photo => images.push(photo.src.original));
+            })
+            .catch((error) => console.error(error));
+        }
+        let currentImageIndex = 0;
+        const carruselImage = document.getElementById('carrusel-image');
+        carruselImage.src = images[currentImageIndex];
+        setInterval(() => {
+           currentImageIndex = (currentImageIndex + 1) % images.length;
+           console.log(currentImageIndex);
+           carruselImage.src = images[currentImageIndex]; 
+        }, 5000);
+    </script>
+</body>
+
+</html>
